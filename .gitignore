@@ -1,0 +1,38 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Hidden files in Jupyter Notebook
+*.ipynb~
+
+# Output files
+*.out
+*.log
+*.aux
+*.toc
+*.bbl
+*.blg
+
+# Python virtual environment
+venv/
+.env/
+
+# Jupyter Notebook metadata
+**/.ipynb_checkpoints/*
+
+# Jupyter Notebook extensions and configurations
+.jupyter/
+
+# Jupyter Kernel specifications
+.kernels/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+.DS_Store

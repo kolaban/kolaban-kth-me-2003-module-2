@@ -1,0 +1,17 @@
+services:
+  jupyter-notebook-service:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: ${CONTAINER_NAME}
+    command: start-notebook.sh
+    user: root
+    ports:
+      - "${JUPYTER_PORT}:8888"
+    volumes:
+      - ./notebooks/:/home/jovyan/work
+    working_dir: /home/jovyan/work
+    environment:
+      JUPYTER_ENABLE_LAB: "yes"
+      JUPYTER_TOKEN: "${JUPYTER_PASSWORD}"
+      NB_UID: "${UID}" # Hardcoded to make things easy
